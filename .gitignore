@@ -1,0 +1,20 @@
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Generated data
+chroma_db/
+
+# Documents: ignore everything in data/ except the fake sample
+data/*
+!data/fake_resume.pdf
+resume.pdf
+
+# Windows download markers that show up in WSL
+*:Zone.Identifier
