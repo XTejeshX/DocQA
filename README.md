@@ -36,8 +36,8 @@ Developed and tested on Python 3.14, WSL2 (Ubuntu), and Ollama with the two mode
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/XTejeshX/DocQA.git
+cd DocQA
 
 python -m venv venv
 source venv/bin/activate
