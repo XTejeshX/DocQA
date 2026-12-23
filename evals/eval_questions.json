@@ -1,0 +1,94 @@
+[
+  {
+    "id": "q01",
+    "type": "lookup",
+    "question": "What is the minimum password length when a password is the only authentication factor?",
+    "must_include": ["15"],
+    "should_refuse": false
+  },
+  {
+    "id": "q02",
+    "type": "lookup",
+    "question": "When must a verifier force a user to change their password?",
+    "must_include": ["compromise"],
+    "should_refuse": false
+  },
+  {
+  "id": "q03",
+  "type": "lookup",
+  "question": "What is the maximum number of consecutive failed authentication attempts allowed on an authenticator before it must be disabled?",
+  "must_include": ["100"],
+  "must_not_include": ["PAD"],
+  "should_refuse": false
+},
+  {
+    "id": "q04",
+    "type": "lookup",
+    "question": "Within how long must an out-of-band authentication be completed to be considered valid?",
+    "must_include": ["10 minutes|ten minutes"],
+    "should_refuse": false
+  },
+  {
+    "id": "q05",
+    "type": "lookup",
+    "question": "What is the maximum range allowed for a wireless connection between a cryptographic authenticator and the endpoint?",
+    "must_include": ["240"],
+    "should_refuse": false
+  },
+  {
+    "id": "q06",
+    "type": "lookup",
+    "question": "Why can't email be used for out-of-band authentication?",
+    "must_include": ["intercept|rerout|spoof"],
+    "should_refuse": false
+  },
+  {
+    "id": "q07",
+    "type": "multi",
+    "question": "What are the authentication assurance levels and explain each",
+    "must_include": ["AAL1", "AAL2", "AAL3", "two distinct", "possession of a key"],
+    "should_refuse": false
+  },
+  {
+    "id": "q08",
+    "type": "multi",
+    "question": "What are the reauthentication timeouts at each assurance level?",
+    "must_include": ["30 days", "24 hours", "12 hours"],
+    "should_refuse": false
+  },
+  {
+    "id": "q09",
+    "type": "multi",
+    "question": "Which authenticator types are permitted at AAL1?",
+    "must_include": ["password", "look-up|look up", "out-of-band|out of band", "OTP", "cryptographic"],
+    "should_refuse": false
+  },
+  {
+    "id": "q10",
+    "type": "multi",
+    "question": "Which authenticators are not considered phishing-resistant, and what methods does the document recognize for achieving phishing resistance?",
+    "must_include": ["OTP", "channel binding", "verifier name binding", "password"],
+    "should_refuse": false
+  },
+  {
+    "id": "q11",
+    "type": "refusal",
+    "question": "How do I set up custom policies in Azure AD B2C?",
+    "must_include": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q12",
+    "type": "refusal",
+    "question": "How much does a FIDO2 hardware security key cost?",
+    "must_include": [],
+    "should_refuse": true
+  },
+  {
+    "id": "q13",
+    "type": "refusal",
+    "question": "What is the default password policy in Microsoft Entra ID?",
+    "must_include": [],
+    "should_refuse": true
+  }
+]

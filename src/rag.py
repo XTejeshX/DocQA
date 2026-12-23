@@ -51,7 +51,7 @@ llm = ChatOllama(model=LLM_MODEL, temperature=0)
 
 # --- Core functions ----------------------------------------------------------
 
-def retrieve(question, k=3):
+def retrieve(question, k=9):
     """Return the k chunks (LangChain Documents) closest in meaning to the question.
 
     Documents are returned as-is rather than as plain text, so callers can read

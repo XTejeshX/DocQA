@@ -10,6 +10,7 @@ __pycache__/
 
 # Generated data
 chroma_db/
+evals/results/
 
 # Documents: ignore everything in data/ except the fake sample
 data/*
